@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf5eb" />
+    <title>A Garden for You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ambient" aria-hidden="true"></div>
+    <button id="music-toggle" class="music-toggle" aria-label="Toggle music" hidden>♪ <span>play our song</span></button>
+    <audio id="song-audio" loop></audio>
+
+    <div id="intro-screen" class="intro-screen">
+      <p class="eyebrow" id="intro-eyebrow"></p>
+      <button class="seed-button" id="seed-button" aria-label="Begin the garden story">
+        <span class="seed-jar"><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i><i class="stem"></i><b>✿</b></span>
+      </button>
+      <p class="tap-hint">touch the seed to begin <span>and let our story bloom</span></p>
+    </div>
+
+    <main>
+      <section id="hero" class="wrap hero">
+        <div class="hero-photo" id="hero-photo-slot"></div>
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-title"></h1>
+        <p class="script" id="hero-tagline"></p>
+        <p class="intro" id="hero-intro"></p>
+        <div class="song-card" id="song-card">
+          <span class="song-flower">✿</span><div><strong id="song-title"></strong><small id="song-subtitle"></small></div>
+          <button id="song-play" aria-label="Play music" aria-pressed="false"><span>▷</span></button>
+        </div>
+        <div class="thumb-row" id="hero-thumbs"></div>
+        <a href="#gallery" class="btn">wander into our garden <span>↓</span></a>
+      </section>
+
+      <section id="gallery" class="wrap section">
+        <header class="section-head"><p class="eyebrow">memory garden</p><h2>Moments that<br><em>kept blooming.</em></h2><p>Choose a flower to uncover one of our little worlds.</p></header>
+        <div class="carousel">
+          <button class="arrow prev" id="prevBtn" aria-label="Previous memory">←</button>
+          <button class="arrow next" id="nextBtn" aria-label="Next memory">→</button>
+          <article class="memory-card"><p class="memory-number" id="carousel-counter"></p><div class="photo" id="carousel-photo"></div><p class="caption" id="carousel-caption"></p></article>
+        </div>
+        <div class="dots" id="carousel-dots" aria-label="Choose a memory"></div>
+        <a href="#reasons" class="btn">discover the little things <span>↓</span></a>
+      </section>
+
+      <section id="reasons" class="wrap section">
+        <header class="section-head"><p class="eyebrow">flowers for you</p><h2>Reasons I<br><em>adore you.</em></h2><p>Tap a bloom. Every one holds something I love about you.</p></header>
+        <div class="reason-garden" id="reason-grid"></div>
+      </section>
+
+      <section id="letter" class="wrap section letter-wrap">
+        <div class="letter-avatar">✿</div><p class="eyebrow">a note from my heart</p>
+        <button id="letter-button" class="letter-button" aria-expanded="false"><span class="letter-prompt">Unfold my letter</span><article class="letter-card"><p class="letter-heading" id="letter-heading"></p><div id="letter-intro-body"></div><div class="letter-photos" id="letter-photos"></div><div id="letter-main-body"></div><p class="sign-off" id="letter-signoff"></p></article></button>
+      </section>
+    </main>
+    <footer><p id="footer-line"></p><button class="secret-bloom" id="secret-bloom">✿ <span>one last bloom</span></button><p class="secret-note" id="secret-note"></p></footer>
+    <script src="config.js"></script><script src="script.js"></script>
+  </body>
+</html>
